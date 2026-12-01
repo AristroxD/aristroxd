@@ -2,12 +2,12 @@
 
 <!-- Animated Typing Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=90&lines=DEBAJIT+DUTTA+%2F%2F+ARISTRO;CS+Undergrad+%E2%80%A2+Systems%2C+AI+%26+Creative+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=90&lines=DEBAJIT+DUTTA+%2F%2F+ARISTRO;CS+Undergrad+%E2%80%A2+Systems%2C+Cloudops+%26" alt="Typing SVG" />
 </a>
 
 <!-- Anime Banner -->
 <p align="center">
-  <img src="YOUR_ANIME_GIF_URL_OR_PATH" width="720" alt="Anime Banner" />
+  <img src="58cbfacce59696e1a968afbf32288bd7.jpg" width="450" alt="life lesson" />
 </p>
 
 <p align="center">
