@@ -2,7 +2,7 @@
 
 <!-- Animated Typing Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=90&lines=DEBAJIT+DUTTA+%2F%2F+ARISTRO;CS+Undergrad+%E2%80%A2+Systems%2C+Cloudops+%26" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=90&lines=DEBAJIT+DUTTA+%2F%2F+ARISTRO;CS+Undergrad+%E2%80%A2+Systems%2C+Cloudops" alt="Typing SVG" />
 </a>
 
 <!-- Anime Banner -->
@@ -29,9 +29,10 @@
 
 ```yaml
 name: Debajit Dutta (Aristro)
-education: B.Sc. Computer Science (University of Kalyani) + OSSU Core CS
+education: B.Sc. Computer Science 
 focus:
-  - Low-level systems & memory fundamentals in C
-  - Algorithms, AI experiments & generative visuals in Python
-  - Interactive web interfaces & 3D graphics
-philosophy: "Understand how it works from the ground up, then build something weird with it."
+  - C/C++
+  - Algorithms, AI/ML & Python
+  - CloudOps, Linux, containers & AWS infrastructure
+"Memento mori, Memento vivere — Remember you must die, so remember to live."
+at the end of the day i know nothing, and im notihing 🖤
