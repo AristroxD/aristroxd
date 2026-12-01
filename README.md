@@ -35,4 +35,4 @@ focus:
   - Algorithms, AI/ML & Python
   - CloudOps, Linux, containers & AWS infrastructure
 "Memento mori, Memento vivere — Remember you must die, so remember to live."
-at the end of the day i know nothing, and im notihing 🖤
+at the end of the day i know nothing, and im nothing 🖤
